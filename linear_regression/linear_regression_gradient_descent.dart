@@ -1,4 +1,4 @@
-// 1 - Linear regression. Simple version using gradient descent.
+// Linear regression. Simple version using gradient descent.
 import 'common.dart';
 
 const int epochs = 35000; // Training loop iteration count.

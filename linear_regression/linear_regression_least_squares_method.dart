@@ -1,4 +1,4 @@
-// 1 - Linear regression. Simple straightforward version using the least
+// Linear regression. Simple straightforward version using the least
 // squares method.
 import 'common.dart';
 
